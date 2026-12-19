@@ -42,7 +42,7 @@
         "source/**/*.d.ts"
     ],
     "devDependencies": {
-        "@onefinity/eslint-config": "^4.6.0",
+        "@onefinity/eslint-config": "^5.0.0",
         "@types/node": "^26.6.11",
         "husky": "^9.1.7",
         "rimraf": "^6.1.5",
